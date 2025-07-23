@@ -4001,6 +4001,7 @@ CONFIG_Init-manager-systemd=y
 #
 # CONFIG_gpio-demo is not set
 CONFIG_iperf3=y
+CONFIG_msc-app=y
 # CONFIG_peekpoke is not set
 CONFIG_phytool=y
 
