@@ -1,0 +1,10 @@
+**/synth*/
+*.jou
+*.log
+*.rst
+*.str
+*.old
+*.bit
+*.xsa
+**/*_hw/
+**/configs/**
