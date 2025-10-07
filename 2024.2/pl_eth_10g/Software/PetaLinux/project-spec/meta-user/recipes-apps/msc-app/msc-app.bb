@@ -8,7 +8,8 @@ SRC_URI += "file://LICENSE.txt"
 CONFFILES:${PN} += "${sysconfdir}/msc-gps/config.json"
 CONFFILES:${PN} += "${sysconfdir}/msc-sdr/config.json"
 
-SRCREV = "${AUTOREV}"
+#SRCREV = "${AUTOREV}"
+SRCREV = "ae145639c4c073102dc04463799e17c595e77e67"
 
 S = "${WORKDIR}/git"
 
