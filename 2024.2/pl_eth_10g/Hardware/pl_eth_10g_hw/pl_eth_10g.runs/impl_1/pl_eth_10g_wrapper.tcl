@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper.tcl"
+  variable script "/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper.tcl"
   variable category "vivado_impl"
 }
 
@@ -106,9 +106,9 @@ set ACTIVE_STEP write_bitstream
 set rc [catch {
   create_msg_db write_bitstream.pb
   set_param chipscope.maxJobs 5
-  set_param runs.launchOptions { -jobs 11  }
+  set_param runs.launchOptions { -jobs 10  }
   open_checkpoint pl_eth_10g_wrapper_routed.dcp
-  set_property webtalk.parent_dir /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.cache/wt [current_project]
+  set_property webtalk.parent_dir /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.cache/wt [current_project]
 set_property TOP pl_eth_10g_wrapper [current_fileset]
 OPTRACE "read constraints: write_bitstream" START { }
 OPTRACE "read constraints: write_bitstream" END { }

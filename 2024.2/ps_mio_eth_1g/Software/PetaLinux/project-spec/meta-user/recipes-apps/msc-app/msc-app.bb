@@ -1,23 +1,39 @@
-#
-# This file is the msc-app recipe.
-#
+SUMMARY = "msc-services app"
+LICENSE = "CLOSED"
+LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=59905deb64d89847d5ab59abaaee4558"
 
-SUMMARY = "Simple msc-app application"
-SECTION = "PETALINUX/apps"
-LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
+SRC_URI = "gitsm://git@github.com/DistributedSpectrum/msc-services.git;protocol=ssh;branch=dev/yocto;"
+SRC_URI += "file://LICENSE.txt"
 
-SRC_URI = "file://msc-app.c \
-	   file://Makefile \
-		  "
+CONFFILES:${PN} += "${sysconfdir}/msc-gps/config.json"
+CONFFILES:${PN} += "${sysconfdir}/msc-sdr/config.json"
 
-S = "${WORKDIR}"
+SRCREV = "${AUTOREV}"
 
-do_compile() {
-	     oe_runmake
-}
+S = "${WORKDIR}/git"
+
+inherit cmake pkgconfig systemd
+
+DEPENDS += "protobuf protobuf-native zeromq protobuf czmq"
+
+EXTRA_OECMAKE += "-DYOCTO=ON"
+
+SYSTEMD_SERVICE:${PN} = "msc-sdr.service msc-gps.service"
+SYSTEMD_AUTO_ENABLE:${PN} = "enable"
 
 do_install() {
-	     install -d ${D}${bindir}
-	     install -m 0755 msc-app ${D}${bindir}
+    install -d ${D}${bindir}
+    install -m 0755 ${B}/gps/msc-gps ${D}${bindir}/msc-gps
+    install -m 0755 ${B}/sdr/sdr_main ${D}${bindir}/msc-sdr
+
+    install -d ${D}${systemd_system_unitdir}
+    install -m 0644 ${S}/sdr/msc-sdr.service ${D}${systemd_system_unitdir}/msc-sdr.service
+    install -m 0644 ${S}/gps/msc-gps.service ${D}${systemd_system_unitdir}/msc-gps.service
+
+    install -d ${D}${sysconfdir}/msc-sdr
+    install -m 0644 ${S}/sdr/config.json ${D}${sysconfdir}/msc-sdr/config.json
+
+    install -d ${D}${sysconfdir}/msc-gps
+    install -m 0644 ${S}/gps/config.json ${D}${sysconfdir}/msc-gps/config.json
 }
+

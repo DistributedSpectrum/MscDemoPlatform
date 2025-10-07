@@ -11,6 +11,26 @@ config iperf3
 	 bool "iperf3"
 	 help
 	
+config msc-app  
+	 bool "msc-app"
+	 help
+	
+config msc-peekpoke  
+	 bool "msc-peekpoke"
+	 help
+	
+config msc-server  
+	 bool "msc-server"
+	 help
+	
+config msc-system  
+	 bool "msc-system"
+	 help
+	
+config nginx  
+	 bool "nginx"
+	 help
+	
 config peekpoke  
 	 bool "peekpoke"
 	 help

@@ -1,0 +1,9 @@
+[submodule "2024.2/ps_mio_eth_1g/Software/PetaLinux/project-spec/meta-rust-bin"]
+	path = 2024.2/ps_mio_eth_1g/Software/PetaLinux/project-spec/meta-rust-bin
+	url = git@github.com:rust-embedded/meta-rust-bin.git
+[submodule "2024.2/ps_mio_eth_1g/Software/PetaLinux/project-spec/meta-openembedded"]
+	path = 2024.2/ps_mio_eth_1g/Software/PetaLinux/project-spec/meta-openembedded
+	url = git@github.com:openembedded/meta-openembedded.git
+[submodule "2024.2/pl_eth_10g/Software/PetaLinux/project-spec/meta-rust-bin"]
+	path = 2024.2/pl_eth_10g/Software/PetaLinux/project-spec/meta-rust-bin
+	url = https://github.com/rust-embedded/meta-rust-bin.git

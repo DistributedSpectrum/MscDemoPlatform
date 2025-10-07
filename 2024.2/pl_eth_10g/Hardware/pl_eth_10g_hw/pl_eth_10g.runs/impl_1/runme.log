@@ -7,183 +7,183 @@
   **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
   **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
   **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Wed Jun  4 09:30:58 2025
+  **** Start of session at: Wed Aug  6 11:52:21 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source pl_eth_10g_wrapper.tcl -notrace
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/elya/Xilinx/Vivado/2024.2/data/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/eric/Xilinx/Vivado/2024.2/data/ip'.
 Command: link_design -top pl_eth_10g_wrapper -part xczu9eg-ffvb1156-2-e
 Design is defaulting to srcset: sources_1
 Design is defaulting to constrset: constrs_1
 INFO: [Device 21-403] Loading part xczu9eg-ffvb1156-2-e
-Netlist sorting complete. Time (s): cpu = 00:00:00.26 ; elapsed = 00:00:00.26 . Memory (MB): peak = 2541.754 ; gain = 0.000 ; free physical = 12579 ; free virtual = 21962
+Netlist sorting complete. Time (s): cpu = 00:00:00.24 ; elapsed = 00:00:00.24 . Memory (MB): peak = 2384.195 ; gain = 0.000 ; free physical = 44936 ; free virtual = 50737
 INFO: [Netlist 29-17] Analyzing 897 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-479] Netlist was created with Vivado 2024.2
 INFO: [Project 1-570] Preparing netlist for logic optimization
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0_board.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0_board.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0.xdc:50]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_zynq_ultra_ps_e_0_0/pl_eth_10g_zynq_ultra_ps_e_0_0.xdc] for cell 'pl_eth_10g_i/zups/zynq_ultra_ps_e_0/inst'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_zynq_ultra_ps_e_0_0/pl_eth_10g_zynq_ultra_ps_e_0_0.xdc] for cell 'pl_eth_10g_i/zups/zynq_ultra_ps_e_0/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
-WARNING: [Vivado_Tcl 4-919] Waiver ID 'CDC-1' -from list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0.xdc:61]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/ip_0/synth/pl_eth_10g_xxv_ethernet_0_0_gt.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst/i_pl_eth_10g_xxv_ethernet_0_0_gt/inst'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/ip_0/synth/pl_eth_10g_xxv_ethernet_0_0_gt.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst/i_pl_eth_10g_xxv_ethernet_0_0_gt/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0_board.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0_board.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0_board.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0_board.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc]
-WARNING: [Vivado 12-584] No ports matched 'gt_rx_gt_port_0_p'. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:20]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:20]
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0_board.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0_board.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0.xdc:50]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_rst_ps8_0_99M_0/pl_eth_10g_rst_ps8_0_99M_0.xdc] for cell 'pl_eth_10g_i/zups/rst_ps8_0_99M/U0'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_zynq_ultra_ps_e_0_0/pl_eth_10g_zynq_ultra_ps_e_0_0.xdc] for cell 'pl_eth_10g_i/zups/zynq_ultra_ps_e_0/inst'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_zynq_ultra_ps_e_0_0/pl_eth_10g_zynq_ultra_ps_e_0_0.xdc] for cell 'pl_eth_10g_i/zups/zynq_ultra_ps_e_0/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
+WARNING: [Vivado_Tcl 4-919] Waiver ID 'CDC-1' -from list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0.xdc:61]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/ip_0/synth/pl_eth_10g_xxv_ethernet_0_0_gt.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst/i_pl_eth_10g_xxv_ethernet_0_0_gt/inst'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/ip_0/synth/pl_eth_10g_xxv_ethernet_0_0_gt.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst/i_pl_eth_10g_xxv_ethernet_0_0_gt/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0_board.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0_board.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_xxv_ethernet_0_0/synth/pl_eth_10g_xxv_ethernet_0_0.xdc] for cell 'pl_eth_10g_i/xxv_ethernet_0/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0_board.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0_board.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_gpio_0_0/pl_eth_10g_axi_gpio_0_0.xdc] for cell 'pl_eth_10g_i/axi_gpio_0/U0'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc]
+WARNING: [Vivado 12-584] No ports matched 'gt_rx_gt_port_0_p'. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:20]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:20]
 Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-WARNING: [Vivado 12-584] No ports matched 'gt_rx_gt_port_0_n'. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:21]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:21]
+WARNING: [Vivado 12-584] No ports matched 'gt_rx_gt_port_0_n'. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:21]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:21]
 Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-WARNING: [Vivado 12-584] No ports matched 'gt_tx_gt_port_0_p'. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:22]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:22]
+WARNING: [Vivado 12-584] No ports matched 'gt_tx_gt_port_0_p'. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:22]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:22]
 Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-WARNING: [Vivado 12-584] No ports matched 'gt_tx_gt_port_0_n'. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:23]
-CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:23]
+WARNING: [Vivado 12-584] No ports matched 'gt_tx_gt_port_0_n'. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:23]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc:23]
 Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc]
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s00_couplers/auto_us/inst'
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:9]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:12]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:15]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:18]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:21]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:24]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:27]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:33]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:36]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:42]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:45]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:48]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:51]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:54]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s00_couplers/auto_us/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_us/inst'
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:9]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:12]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:15]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:18]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:21]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:24]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:27]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:33]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:36]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:42]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:45]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:48]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:51]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:54]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_us/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_cc/inst'
-INFO: [Timing 38-35] Done setting XDC timing constraints. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:16]
-INFO: [Timing 38-2] Deriving generated clocks [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:16]
-all_fanout: Time (s): cpu = 00:00:09 ; elapsed = 00:00:07 . Memory (MB): peak = 3469.316 ; gain = 807.504 ; free physical = 11947 ; free virtual = 21332
-WARNING: [Vivado_Tcl 4-2057] Waiver ID 'LUTAR-1' object list specifies likely unusable hierarchical instance 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi'. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:30]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:35]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:42]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:45]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:49]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:52]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:56]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:60]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:63]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:66]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:70]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_cc/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_us/inst'
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:9]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:12]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:15]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:18]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:21]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:24]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:27]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:33]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:36]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:42]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:45]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:48]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:51]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:54]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_us/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_cc/inst'
-WARNING: [Vivado_Tcl 4-2057] Waiver ID 'LUTAR-1' object list specifies likely unusable hierarchical instance 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi'. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:30]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:35]
-INFO: [Common 17-14] Message 'Vivado 12-180' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:42]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:45]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:49]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:52]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:56]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:60]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:63]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:66]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:70]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_cc/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s00_couplers/auto_ds/inst'
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:9]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:12]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:15]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:18]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:21]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:24]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:27]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:30]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:33]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:36]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:42]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:45]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:48]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:51]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:54]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s00_couplers/auto_ds/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s01_couplers/auto_ds/inst'
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:9]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:12]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:15]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:18]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:21]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:24]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:27]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:30]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:33]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:36]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:39]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:42]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:45]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:48]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:51]
-WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:54]
-INFO: [Common 17-14] Message 'Vivado_Tcl 4-921' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:54]
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s01_couplers/auto_ds/inst'
-Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0_clocks.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
-Finished Parsing XDC File [/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0_clocks.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/constraints/constraints.xdc]
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s00_couplers/auto_us/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc:54]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_0/pl_eth_10g_axi_pl_ps_imp_auto_us_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s00_couplers/auto_us/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_us/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc:54]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_1/pl_eth_10g_axi_pl_ps_imp_auto_us_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_us/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_cc/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:16]
+INFO: [Timing 38-2] Deriving generated clocks [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:16]
+all_fanout: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 3319.867 ; gain = 815.613 ; free physical = 44325 ; free virtual = 50056
+WARNING: [Vivado_Tcl 4-2057] Waiver ID 'LUTAR-1' object list specifies likely unusable hierarchical instance 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi'. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:30]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:35]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:49]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:52]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:56]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:60]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:63]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:66]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc:70]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_0/pl_eth_10g_axi_pl_ps_imp_auto_cc_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s01_couplers/auto_cc/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_us/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc:54]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_us_2/pl_eth_10g_axi_pl_ps_imp_auto_us_2_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_us/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_cc/inst'
+WARNING: [Vivado_Tcl 4-2057] Waiver ID 'LUTAR-1' object list specifies likely unusable hierarchical instance 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi'. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:30]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:35]
+INFO: [Common 17-14] Message 'Vivado 12-180' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:49]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:52]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:56]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:60]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:63]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:66]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc:70]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_pl_ps_imp_auto_cc_1/pl_eth_10g_axi_pl_ps_imp_auto_cc_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/axi_pl_ps/s02_couplers/auto_cc/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s00_couplers/auto_ds/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:30]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc:54]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_0/pl_eth_10g_ps_axi_periph_imp_auto_ds_0_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s00_couplers/auto_ds/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s01_couplers/auto_ds/inst'
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:9]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:12]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:15]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:18]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:21]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:24]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:27]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:30]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:33]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-1' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:36]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:39]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:42]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-10' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:45]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-2' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:48]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:51]
+WARNING: [Vivado_Tcl 4-921] Waiver ID 'CDC-11' -to list should not be empty. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:54]
+INFO: [Common 17-14] Message 'Vivado_Tcl 4-921' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc:54]
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_ps_axi_periph_imp_auto_ds_1/pl_eth_10g_ps_axi_periph_imp_auto_ds_1_clocks.xdc] for cell 'pl_eth_10g_i/zups/ps_axi_periph/s01_couplers/auto_ds/inst'
+Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0_clocks.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
+Finished Parsing XDC File [/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.gen/sources_1/bd/pl_eth_10g/ip/pl_eth_10g_axi_dma_0_0/pl_eth_10g_axi_dma_0_0_clocks.xdc] for cell 'pl_eth_10g_i/axi_dma_0/U0'
 INFO: [Project 1-1714] 74 XPM XDC files have been applied to the design.
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
 INFO: [Project 1-1687] 159 scoped IP constraints or related sub-commands were skipped due to synthesis logic optimizations usually triggered by constant connectivity or unconnected output pins. To review the skipped constraints and messages, run the command 'set_param netlist.IPMsgFiltering false' before opening the design.
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3469.316 ; gain = 0.000 ; free physical = 11940 ; free virtual = 21325
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3319.867 ; gain = 0.000 ; free physical = 44315 ; free virtual = 50049
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 60 instances were transformed.
   RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 18 instances
@@ -193,7 +193,7 @@ INFO: [Project 1-111] Unisim Transformation Summary:
 
 16 Infos, 107 Warnings, 4 Critical Warnings and 0 Errors encountered.
 link_design completed successfully
-link_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:21 . Memory (MB): peak = 3469.316 ; gain = 1899.031 ; free physical = 11940 ; free virtual = 21325
+link_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:21 . Memory (MB): peak = 3319.867 ; gain = 1848.250 ; free physical = 44312 ; free virtual = 50045
 Command: opt_design
 Attempting to get a license for feature 'Implementation' and/or device 'xczu9eg'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xczu9eg'
@@ -204,13 +204,13 @@ INFO: [DRC 23-27] Running DRC with 8 threads
 INFO: [Project 1-461] DRC finished with 0 Errors
 INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
 
-Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.47 . Memory (MB): peak = 3487.160 ; gain = 17.844 ; free physical = 11885 ; free virtual = 21271
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.45 . Memory (MB): peak = 3343.648 ; gain = 23.781 ; free physical = 44266 ; free virtual = 50002
 
 Starting Cache Timing Information Task
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 Ending Cache Timing Information Task | Checksum: 1dcd78ac0
 
-Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.64 . Memory (MB): peak = 3487.160 ; gain = 0.000 ; free physical = 11872 ; free virtual = 21259
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.56 . Memory (MB): peak = 3343.648 ; gain = 0.000 ; free physical = 44228 ; free virtual = 49966
 
 Starting Logic Optimization Task
 
@@ -219,30 +219,30 @@ Phase 1 Initialization
 Phase 1.1 Core Generation And Design Setup
 Phase 1.1 Core Generation And Design Setup | Checksum: 1dcd78ac0
 
-Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11586 ; free virtual = 20973
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43863 ; free virtual = 49715
 
 Phase 1.2 Setup Constraints And Sort Netlist
 Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 1dcd78ac0
 
-Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11586 ; free virtual = 20973
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43863 ; free virtual = 49715
 Phase 1 Initialization | Checksum: 1dcd78ac0
 
-Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11586 ; free virtual = 20973
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43863 ; free virtual = 49715
 
 Phase 2 Timer Update And Timing Data Collection
 
 Phase 2.1 Timer Update
 Phase 2.1 Timer Update | Checksum: 1dcd78ac0
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.33 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11586 ; free virtual = 20972
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.31 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43868 ; free virtual = 49703
 
 Phase 2.2 Timing Data Collection
 Phase 2.2 Timing Data Collection | Checksum: 1dcd78ac0
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.37 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11586 ; free virtual = 20972
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.35 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43866 ; free virtual = 49701
 Phase 2 Timer Update And Timing Data Collection | Checksum: 1dcd78ac0
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.37 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11586 ; free virtual = 20972
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.36 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43866 ; free virtual = 49701
 
 Phase 3 Retarget
 INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
@@ -252,7 +252,7 @@ INFO: [Opt 31-138] Pushed 37 inverter(s) to 1650 load pin(s).
 INFO: [Opt 31-49] Retargeted 0 cell(s).
 Phase 3 Retarget | Checksum: 1e8afe284
 
-Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.89 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11591 ; free virtual = 20978
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.86 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43855 ; free virtual = 49691
 Retarget | Checksum: 1e8afe284
 INFO: [Opt 31-389] Phase Retarget created 23 cells and removed 435 cells
 INFO: [Opt 31-1021] In phase Retarget, 116 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
@@ -261,19 +261,19 @@ Phase 4 Constant propagation
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
 Phase 4 Constant propagation | Checksum: 16a6e6e25
 
-Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11590 ; free virtual = 20977
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43921 ; free virtual = 49701
 Constant propagation | Checksum: 16a6e6e25
 INFO: [Opt 31-389] Phase Constant propagation created 143 cells and removed 264 cells
 INFO: [Opt 31-1021] In phase Constant propagation, 116 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
 
 Phase 5 Sweep
 INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
-Done building netlist checker database: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11590 ; free virtual = 20977
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43919 ; free virtual = 49699
 INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
-Done building netlist checker database: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11588 ; free virtual = 20975
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43907 ; free virtual = 49687
 Phase 5 Sweep | Checksum: 201180884
 
-Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3784.059 ; gain = 0.000 ; free physical = 11588 ; free virtual = 20975
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3625.547 ; gain = 0.000 ; free physical = 43931 ; free virtual = 49711
 Sweep | Checksum: 201180884
 INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 908 cells
 INFO: [Opt 31-1021] In phase Sweep, 376 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
@@ -282,7 +282,7 @@ Phase 6 BUFG optimization
 INFO: [Opt 31-1077] Phase BUFG optimization inserted 0 global clock buffer(s) for CLOCK_LOW_FANOUT.
 Phase 6 BUFG optimization | Checksum: 201180884
 
-Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3816.074 ; gain = 32.016 ; free physical = 11588 ; free virtual = 20975
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3657.562 ; gain = 32.016 ; free physical = 43933 ; free virtual = 49713
 BUFG optimization | Checksum: 201180884
 INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
 
@@ -290,14 +290,14 @@ Phase 7 Shift Register Optimization
 INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
 Phase 7 Shift Register Optimization | Checksum: 201180884
 
-Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3816.074 ; gain = 32.016 ; free physical = 11587 ; free virtual = 20975
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3657.562 ; gain = 32.016 ; free physical = 43942 ; free virtual = 49722
 Shift Register Optimization | Checksum: 201180884
 INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
 
 Phase 8 Post Processing Netlist
 Phase 8 Post Processing Netlist | Checksum: 201180884
 
-Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3816.074 ; gain = 32.016 ; free physical = 11587 ; free virtual = 20975
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3657.562 ; gain = 32.016 ; free physical = 43941 ; free virtual = 49722
 Post Processing Netlist | Checksum: 201180884
 INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
 INFO: [Opt 31-1021] In phase Post Processing Netlist, 143 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
@@ -307,19 +307,19 @@ Phase 9 Finalization
 Phase 9.1 Finalizing Design Cores and Updating Shapes
 Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 20b8da9ba
 
-Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3816.074 ; gain = 32.016 ; free physical = 11586 ; free virtual = 20974
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3657.562 ; gain = 32.016 ; free physical = 43945 ; free virtual = 49736
 
 Phase 9.2 Verifying Netlist Connectivity
 
 Starting Connectivity Check Task
 
-Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3816.074 ; gain = 0.000 ; free physical = 11586 ; free virtual = 20974
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3657.562 ; gain = 0.000 ; free physical = 43937 ; free virtual = 49728
 Phase 9.2 Verifying Netlist Connectivity | Checksum: 20b8da9ba
 
-Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3816.074 ; gain = 32.016 ; free physical = 11586 ; free virtual = 20974
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3657.562 ; gain = 32.016 ; free physical = 43937 ; free virtual = 49728
 Phase 9 Finalization | Checksum: 20b8da9ba
 
-Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3816.074 ; gain = 32.016 ; free physical = 11586 ; free virtual = 20974
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3657.562 ; gain = 32.016 ; free physical = 43937 ; free virtual = 49728
 Opt_design Change Summary
 =========================
 
@@ -338,7 +338,7 @@ Opt_design Change Summary
 
 Ending Logic Optimization Task | Checksum: 20b8da9ba
 
-Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3816.074 ; gain = 32.016 ; free physical = 11586 ; free virtual = 20974
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3657.562 ; gain = 32.016 ; free physical = 43937 ; free virtual = 49728
 
 Starting Power Optimization Task
 INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
@@ -357,44 +357,44 @@ INFO: [Pwropt 34-201] Structural ODC has moved 133 WE to EN ports
 Number of BRAM Ports augmented: 4 newly gated: 133 Total Ports: 278
 Ending PowerOpt Patch Enables Task | Checksum: 21e0464d0
 
-Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10175 ; free virtual = 19569
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42125 ; free virtual = 48004
 Ending Power Optimization Task | Checksum: 21e0464d0
 
-Time (s): cpu = 00:00:32 ; elapsed = 00:00:17 . Memory (MB): peak = 5248.684 ; gain = 1432.609 ; free physical = 10175 ; free virtual = 19569
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:16 . Memory (MB): peak = 5100.242 ; gain = 1442.680 ; free physical = 42126 ; free virtual = 48005
 
 Starting Final Cleanup Task
 Ending Final Cleanup Task | Checksum: 21e0464d0
 
-Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10175 ; free virtual = 19569
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42126 ; free virtual = 48005
 
 Starting Netlist Obfuscation Task
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10177 ; free virtual = 19571
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42119 ; free virtual = 47998
 Ending Netlist Obfuscation Task | Checksum: 287afd3eb
 
-Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10177 ; free virtual = 19571
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42119 ; free virtual = 47998
 INFO: [Common 17-83] Releasing license: Implementation
 49 Infos, 107 Warnings, 4 Critical Warnings and 0 Errors encountered.
 opt_design completed successfully
-opt_design: Time (s): cpu = 00:00:42 ; elapsed = 00:00:22 . Memory (MB): peak = 5248.684 ; gain = 1779.367 ; free physical = 10177 ; free virtual = 19571
+opt_design: Time (s): cpu = 00:00:39 ; elapsed = 00:00:21 . Memory (MB): peak = 5100.242 ; gain = 1780.375 ; free physical = 42119 ; free virtual = 47998
 INFO: [Vivado 12-24828] Executing command : report_drc -file pl_eth_10g_wrapper_drc_opted.rpt -pb pl_eth_10g_wrapper_drc_opted.pb -rpx pl_eth_10g_wrapper_drc_opted.rpx
 Command: report_drc -file pl_eth_10g_wrapper_drc_opted.rpt -pb pl_eth_10g_wrapper_drc_opted.pb -rpx pl_eth_10g_wrapper_drc_opted.rpx
 INFO: [IP_Flow 19-1839] IP Catalog is up to date.
 INFO: [DRC 23-27] Running DRC with 8 threads
-INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_drc_opted.rpt.
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_drc_opted.rpt.
 report_drc completed successfully
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Wrote PlaceDB: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10176 ; free virtual = 19573
-Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10176 ; free virtual = 19573
+Wrote PlaceDB: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42162 ; free virtual = 48004
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42162 ; free virtual = 48004
 Writing XDEF routing.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.17 ; elapsed = 00:00:00.04 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10176 ; free virtual = 19573
 Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.2 ; elapsed = 00:00:00.04 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42188 ; free virtual = 48031
 Writing XDEF routing special nets.
-Wrote RouteStorage: Time (s): cpu = 00:00:00.3 ; elapsed = 00:00:00.07 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10176 ; free virtual = 19573
-Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10176 ; free virtual = 19573
-Wrote Device Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10176 ; free virtual = 19573
-Write Physdb Complete: Time (s): cpu = 00:00:00.36 ; elapsed = 00:00:00.1 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10176 ; free virtual = 19573
-INFO: [Common 17-1381] The checkpoint '/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_opt.dcp' has been generated.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.33 ; elapsed = 00:00:00.08 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42189 ; free virtual = 48032
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42189 ; free virtual = 48032
+Wrote Device Cache: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42189 ; free virtual = 48032
+Write Physdb Complete: Time (s): cpu = 00:00:00.4 ; elapsed = 00:00:00.1 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42189 ; free virtual = 48032
+INFO: [Common 17-1381] The checkpoint '/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_opt.dcp' has been generated.
 Command: place_design
 Attempting to get a license for feature 'Implementation' and/or device 'xczu9eg'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xczu9eg'
@@ -413,29 +413,29 @@ Starting Placer Task
 Phase 1 Placer Initialization
 
 Phase 1.1 Placer Initialization Netlist Sorting
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10184 ; free virtual = 19581
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42230 ; free virtual = 48066
 Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 1c9d19cc1
 
-Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10184 ; free virtual = 19581
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10184 ; free virtual = 19581
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42230 ; free virtual = 48066
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42230 ; free virtual = 48066
 
 Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
 Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 1622673c7
 
-Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10173 ; free virtual = 19574
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42227 ; free virtual = 48063
 
 Phase 1.3 Build Placer Netlist Model
 Phase 1.3 Build Placer Netlist Model | Checksum: 192df8ec0
 
-Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10341 ; free virtual = 19593
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42246 ; free virtual = 48086
 
 Phase 1.4 Constrain Clocks/Macros
 Phase 1.4 Constrain Clocks/Macros | Checksum: 192df8ec0
 
-Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10341 ; free virtual = 19593
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42246 ; free virtual = 48086
 Phase 1 Placer Initialization | Checksum: 192df8ec0
 
-Time (s): cpu = 00:00:13 ; elapsed = 00:00:06 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10340 ; free virtual = 19592
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42203 ; free virtual = 48027
 
 Phase 2 Global Placement
 
@@ -446,66 +446,66 @@ Phase 2.1.1 Partition Driven Placement
 Phase 2.1.1.1 PBP: Partition Driven Placement
 Phase 2.1.1.1 PBP: Partition Driven Placement | Checksum: 1da09dddd
 
-Time (s): cpu = 00:00:29 ; elapsed = 00:00:12 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10317 ; free virtual = 19571
+Time (s): cpu = 00:00:27 ; elapsed = 00:00:11 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42205 ; free virtual = 48063
 
 Phase 2.1.1.2 PBP: Clock Region Placement
 INFO: [Place 30-3162] Check ILP status : ILP-based clock placer completed successfully.
 Phase 2.1.1.2 PBP: Clock Region Placement | Checksum: 25fab2e01
 
-Time (s): cpu = 00:00:30 ; elapsed = 00:00:13 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10314 ; free virtual = 19570
+Time (s): cpu = 00:00:28 ; elapsed = 00:00:12 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42208 ; free virtual = 48070
 
 Phase 2.1.1.3 PBP: Discrete Incremental
 Phase 2.1.1.3 PBP: Discrete Incremental | Checksum: 222ee6a7a
 
-Time (s): cpu = 00:00:30 ; elapsed = 00:00:13 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 10314 ; free virtual = 19570
+Time (s): cpu = 00:00:28 ; elapsed = 00:00:12 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 42208 ; free virtual = 48070
 
 Phase 2.1.1.4 PBP: Compute Congestion
 Phase 2.1.1.4 PBP: Compute Congestion | Checksum: 222ee6a7a
 
-Time (s): cpu = 00:00:42 ; elapsed = 00:00:16 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9832 ; free virtual = 19088
+Time (s): cpu = 00:00:40 ; elapsed = 00:00:15 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41736 ; free virtual = 47598
 
 Phase 2.1.1.5 PBP: Macro Placement
 Phase 2.1.1.5 PBP: Macro Placement | Checksum: 1ae678f3c
 
-Time (s): cpu = 00:00:42 ; elapsed = 00:00:17 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9848 ; free virtual = 19105
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:16 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41733 ; free virtual = 47595
 
 Phase 2.1.1.6 PBP: UpdateTiming
 Phase 2.1.1.6 PBP: UpdateTiming | Checksum: 1c0c8494a
 
-Time (s): cpu = 00:00:44 ; elapsed = 00:00:18 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9854 ; free virtual = 19110
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41742 ; free virtual = 47604
 
 Phase 2.1.1.7 PBP: Add part constraints
 Phase 2.1.1.7 PBP: Add part constraints | Checksum: 1c0c8494a
 
-Time (s): cpu = 00:00:45 ; elapsed = 00:00:18 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9853 ; free virtual = 19110
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41742 ; free virtual = 47604
 Phase 2.1.1 Partition Driven Placement | Checksum: 1c0c8494a
 
-Time (s): cpu = 00:00:45 ; elapsed = 00:00:18 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9853 ; free virtual = 19110
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41742 ; free virtual = 47604
 Phase 2.1 Floorplanning | Checksum: 1c0c8494a
 
-Time (s): cpu = 00:00:45 ; elapsed = 00:00:18 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9853 ; free virtual = 19110
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41742 ; free virtual = 47604
 
 Phase 2.2 Update Timing before SLR Path Opt
 Phase 2.2 Update Timing before SLR Path Opt | Checksum: 1c0c8494a
 
-Time (s): cpu = 00:00:45 ; elapsed = 00:00:18 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9853 ; free virtual = 19110
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41742 ; free virtual = 47604
 
 Phase 2.3 Post-Processing in Floorplanning
 Phase 2.3 Post-Processing in Floorplanning | Checksum: 1c0c8494a
 
-Time (s): cpu = 00:00:45 ; elapsed = 00:00:18 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9853 ; free virtual = 19110
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41734 ; free virtual = 47596
 
 Phase 2.4 Global Place Phase1
 Phase 2.4 Global Place Phase1 | Checksum: 12c4b1b27
 
-Time (s): cpu = 00:01:54 ; elapsed = 00:00:40 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9798 ; free virtual = 19056
+Time (s): cpu = 00:01:46 ; elapsed = 00:00:38 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41724 ; free virtual = 47564
 
 Phase 2.5 Global Place Phase2
 
 Phase 2.5.1 UpdateTiming Before Physical Synthesis
 Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 1ac87a7d9
 
-Time (s): cpu = 00:01:56 ; elapsed = 00:00:41 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9797 ; free virtual = 19055
+Time (s): cpu = 00:01:49 ; elapsed = 00:00:39 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41745 ; free virtual = 47586
 
 Phase 2.5.2 Physical Synthesis In Placer
 INFO: [Physopt 32-1035] Found 0 LUTNM shape to break, 969 LUT instances to create LUTNM shape
@@ -514,7 +514,7 @@ INFO: [Physopt 32-1138] End 1 Pass. Optimized 375 nets or LUTs. Breaked 0 LUT, c
 INFO: [Physopt 32-1030] Pass 1. Identified 31 candidate driver sets for equivalent driver rewiring.
 INFO: [Physopt 32-661] Optimized 22 nets.  Re-placed 244 instances.
 INFO: [Physopt 32-775] End 1 Pass. Optimized 22 nets or cells. Created 1 new cell, deleted 1 existing cell and moved 244 existing cells
-Netlist sorting complete. Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9783 ; free virtual = 19042
+Netlist sorting complete. Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.07 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41703 ; free virtual = 47578
 INFO: [Physopt 32-65] No nets found for high-fanout optimization.
 INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
 INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
@@ -525,7 +525,7 @@ INFO: [Physopt 32-670] No setup violation found.  BRAM Register Optimization was
 INFO: [Physopt 32-670] No setup violation found.  URAM Register Optimization was not performed.
 INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
 INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9781 ; free virtual = 19040
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41720 ; free virtual = 47570
 
 Summary of Physical Synthesis Optimizations
 ============================================
@@ -550,58 +550,58 @@ Summary of Physical Synthesis Optimizations
 
 Phase 2.5.2 Physical Synthesis In Placer | Checksum: 21af82f19
 
-Time (s): cpu = 00:02:01 ; elapsed = 00:00:45 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9644 ; free virtual = 18907
+Time (s): cpu = 00:01:53 ; elapsed = 00:00:42 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41720 ; free virtual = 47558
 Phase 2.5 Global Place Phase2 | Checksum: 1f1d053bf
 
-Time (s): cpu = 00:02:34 ; elapsed = 00:00:54 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9601 ; free virtual = 18863
+Time (s): cpu = 00:02:25 ; elapsed = 00:00:51 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41636 ; free virtual = 47407
 Phase 2 Global Placement | Checksum: 1f1d053bf
 
-Time (s): cpu = 00:02:34 ; elapsed = 00:00:54 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9601 ; free virtual = 18863
+Time (s): cpu = 00:02:25 ; elapsed = 00:00:51 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41633 ; free virtual = 47403
 
 Phase 3 Detail Placement
 
 Phase 3.1 Commit Multi Column Macros
 Phase 3.1 Commit Multi Column Macros | Checksum: 218cc7fd5
 
-Time (s): cpu = 00:02:49 ; elapsed = 00:00:58 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9604 ; free virtual = 18867
+Time (s): cpu = 00:02:39 ; elapsed = 00:00:55 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41634 ; free virtual = 47402
 
 Phase 3.2 Commit Most Macros & LUTRAMs
 Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 294aa5850
 
-Time (s): cpu = 00:02:52 ; elapsed = 00:00:59 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9604 ; free virtual = 18867
+Time (s): cpu = 00:02:42 ; elapsed = 00:00:56 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41615 ; free virtual = 47383
 
 Phase 3.3 Small Shape DP
 
 Phase 3.3.1 Small Shape Clustering
 Phase 3.3.1 Small Shape Clustering | Checksum: 1a7c2b9f1
 
-Time (s): cpu = 00:03:06 ; elapsed = 00:01:03 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9596 ; free virtual = 18860
+Time (s): cpu = 00:02:55 ; elapsed = 00:01:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41646 ; free virtual = 47398
 
 Phase 3.3.2 Slice Area Swap
 
 Phase 3.3.2.1 Slice Area Swap Initial
 Phase 3.3.2.1 Slice Area Swap Initial | Checksum: 23058597f
 
-Time (s): cpu = 00:03:08 ; elapsed = 00:01:05 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9607 ; free virtual = 18871
+Time (s): cpu = 00:02:57 ; elapsed = 00:01:01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41676 ; free virtual = 47428
 Phase 3.3.2 Slice Area Swap | Checksum: 23058597f
 
-Time (s): cpu = 00:03:08 ; elapsed = 00:01:05 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9607 ; free virtual = 18871
+Time (s): cpu = 00:02:57 ; elapsed = 00:01:02 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41681 ; free virtual = 47433
 Phase 3.3 Small Shape DP | Checksum: 1a09b6e0f
 
-Time (s): cpu = 00:03:15 ; elapsed = 00:01:07 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9633 ; free virtual = 18898
+Time (s): cpu = 00:03:03 ; elapsed = 00:01:03 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41699 ; free virtual = 47451
 
 Phase 3.4 Re-assign LUT pins
 Phase 3.4 Re-assign LUT pins | Checksum: 1cf150abf
 
-Time (s): cpu = 00:03:16 ; elapsed = 00:01:08 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9631 ; free virtual = 18896
+Time (s): cpu = 00:03:04 ; elapsed = 00:01:04 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41701 ; free virtual = 47453
 
 Phase 3.5 Pipeline Register Optimization
 Phase 3.5 Pipeline Register Optimization | Checksum: 2821b6f00
 
-Time (s): cpu = 00:03:17 ; elapsed = 00:01:09 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9631 ; free virtual = 18896
+Time (s): cpu = 00:03:05 ; elapsed = 00:01:05 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41691 ; free virtual = 47443
 Phase 3 Detail Placement | Checksum: 2821b6f00
 
-Time (s): cpu = 00:03:17 ; elapsed = 00:01:09 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9631 ; free virtual = 18896
+Time (s): cpu = 00:03:05 ; elapsed = 00:01:05 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41688 ; free virtual = 47440
 
 Phase 4 Post Placement Optimization and Clean-Up
 
@@ -620,7 +620,7 @@ INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximu
 INFO: [Physopt 32-619] Estimated Timing Summary | WNS=1.886 | TNS=0.000 |
 Phase 1 Physical Synthesis Initialization | Checksum: 21c5bf994
 
-Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.29 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9639 ; free virtual = 18904
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.28 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41721 ; free virtual = 47475
 INFO: [Place 46-35] Processed net pl_eth_10g_i/xxv_ethernet_0/inst/i_pl_eth_10g_xxv_ethernet_0_0_top_0/i_pl_eth_10g_xxv_ethernet_0_0_axi_if_top/i_pif_registers/i_stats_stat_rx_total_bytes_accumulator/E[0], inserted BUFG to drive 1680 loads.
 INFO: [Place 46-35] Processed net pl_eth_10g_i/xxv_ethernet_0/inst/i_pl_eth_10g_xxv_ethernet_0_0_top_0/i_pl_eth_10g_xxv_ethernet_0_0_axi_if_top/i_pif_registers/i_stats_stat_tx_unicast_accumulator/E[0], inserted BUFG to drive 1152 loads.
 INFO: [Place 46-35] Processed net pl_eth_10g_i/xxv_ethernet_0/inst/i_pl_eth_10g_xxv_ethernet_0_0_top_0/i_pl_eth_10g_xxv_ethernet_0_0_CORE/i_TX_TOP/i_TX_CORE/i_TX_CORE_STRIPER/i_RESET_FLOP_TX_LBA/reset_flop_out, inserted BUFG to drive 1080 loads.
@@ -628,27 +628,27 @@ INFO: [Place 46-45] Replicated bufg driver pl_eth_10g_i/xxv_ethernet_0/inst/i_pl
 INFO: [Place 46-56] BUFG insertion identified 3 candidate nets. Inserted BUFG: 3, Replicated BUFG Driver: 1, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
 Ending Physical Synthesis Task | Checksum: 21054a9d2
 
-Time (s): cpu = 00:00:03 ; elapsed = 00:00:00.96 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9632 ; free virtual = 18898
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:00.88 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41715 ; free virtual = 47469
 Phase 4.1.1.1 BUFG Insertion | Checksum: 232ff4adf
 
-Time (s): cpu = 00:03:45 ; elapsed = 00:01:17 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9637 ; free virtual = 18903
+Time (s): cpu = 00:03:31 ; elapsed = 00:01:12 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41711 ; free virtual = 47465
 
 Phase 4.1.1.2 Post Placement Timing Optimization
 INFO: [Place 30-746] Post Placement Timing Summary WNS=1.886. For the most accurate timing information please run report_timing.
 Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 250d03f8b
 
-Time (s): cpu = 00:03:45 ; elapsed = 00:01:17 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9637 ; free virtual = 18902
+Time (s): cpu = 00:03:31 ; elapsed = 00:01:12 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41691 ; free virtual = 47461
 
-Time (s): cpu = 00:03:45 ; elapsed = 00:01:17 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9637 ; free virtual = 18902
+Time (s): cpu = 00:03:31 ; elapsed = 00:01:12 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41691 ; free virtual = 47461
 Phase 4.1 Post Commit Optimization | Checksum: 250d03f8b
 
-Time (s): cpu = 00:03:45 ; elapsed = 00:01:17 . Memory (MB): peak = 5248.684 ; gain = 0.000 ; free physical = 9637 ; free virtual = 18902
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9620 ; free virtual = 18886
+Time (s): cpu = 00:03:31 ; elapsed = 00:01:12 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41695 ; free virtual = 47465
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41666 ; free virtual = 47419
 
 Phase 4.2 Post Placement Cleanup
 Phase 4.2 Post Placement Cleanup | Checksum: 244edad1f
 
-Time (s): cpu = 00:04:03 ; elapsed = 00:01:25 . Memory (MB): peak = 5249.711 ; gain = 1.027 ; free physical = 9619 ; free virtual = 18886
+Time (s): cpu = 00:03:49 ; elapsed = 00:01:21 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41673 ; free virtual = 47427
 
 Phase 4.3 Placer Reporting
 
@@ -669,50 +669,50 @@ INFO: [Place 30-612] Post-Placement Estimated Congestion
 
 Phase 4.3.1 Print Estimated Congestion | Checksum: 244edad1f
 
-Time (s): cpu = 00:04:03 ; elapsed = 00:01:25 . Memory (MB): peak = 5249.711 ; gain = 1.027 ; free physical = 9619 ; free virtual = 18886
+Time (s): cpu = 00:03:49 ; elapsed = 00:01:21 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41673 ; free virtual = 47427
 Phase 4.3 Placer Reporting | Checksum: 244edad1f
 
-Time (s): cpu = 00:04:03 ; elapsed = 00:01:25 . Memory (MB): peak = 5249.711 ; gain = 1.027 ; free physical = 9619 ; free virtual = 18886
+Time (s): cpu = 00:03:49 ; elapsed = 00:01:21 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41683 ; free virtual = 47437
 
 Phase 4.4 Final Placement Cleanup
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9619 ; free virtual = 18886
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41683 ; free virtual = 47437
 
-Time (s): cpu = 00:04:03 ; elapsed = 00:01:25 . Memory (MB): peak = 5249.711 ; gain = 1.027 ; free physical = 9619 ; free virtual = 18886
+Time (s): cpu = 00:03:49 ; elapsed = 00:01:21 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41683 ; free virtual = 47437
 Phase 4 Post Placement Optimization and Clean-Up | Checksum: 23db32493
 
-Time (s): cpu = 00:04:03 ; elapsed = 00:01:25 . Memory (MB): peak = 5249.711 ; gain = 1.027 ; free physical = 9619 ; free virtual = 18886
+Time (s): cpu = 00:03:50 ; elapsed = 00:01:21 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41683 ; free virtual = 47437
 Ending Placer Task | Checksum: 170699730
 
-Time (s): cpu = 00:04:03 ; elapsed = 00:01:25 . Memory (MB): peak = 5249.711 ; gain = 1.027 ; free physical = 9619 ; free virtual = 18885
+Time (s): cpu = 00:03:50 ; elapsed = 00:01:21 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41688 ; free virtual = 47441
 92 Infos, 107 Warnings, 4 Critical Warnings and 0 Errors encountered.
 place_design completed successfully
-place_design: Time (s): cpu = 00:04:09 ; elapsed = 00:01:26 . Memory (MB): peak = 5249.711 ; gain = 1.027 ; free physical = 9619 ; free virtual = 18885
+place_design: Time (s): cpu = 00:03:55 ; elapsed = 00:01:22 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41688 ; free virtual = 47441
 INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
 Running report generation with 3 threads.
 INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file pl_eth_10g_wrapper_control_sets_placed.rpt
-report_control_sets: Time (s): cpu = 00:00:00.41 ; elapsed = 00:00:00.23 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9558 ; free virtual = 18824
+report_control_sets: Time (s): cpu = 00:00:00.4 ; elapsed = 00:00:00.22 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41629 ; free virtual = 47383
 INFO: [Vivado 12-24828] Executing command : report_io -file pl_eth_10g_wrapper_io_placed.rpt
-report_io: Time (s): cpu = 00:00:00.59 ; elapsed = 00:00:00.31 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9568 ; free virtual = 18834
+report_io: Time (s): cpu = 00:00:00.57 ; elapsed = 00:00:00.3 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41624 ; free virtual = 47378
 INFO: [Vivado 12-24828] Executing command : report_utilization -file pl_eth_10g_wrapper_utilization_placed.rpt -pb pl_eth_10g_wrapper_utilization_placed.pb
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.29 ; elapsed = 00:00:00.06 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9560 ; free virtual = 18826
-Wrote PlaceDB: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9567 ; free virtual = 18834
-Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9567 ; free virtual = 18834
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.29 ; elapsed = 00:00:00.07 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41617 ; free virtual = 47372
+Wrote PlaceDB: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41605 ; free virtual = 47359
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41605 ; free virtual = 47359
 Writing XDEF routing.
 Writing XDEF routing logical nets.
 Writing XDEF routing special nets.
-Wrote RouteStorage: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9565 ; free virtual = 18832
-Wrote Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9565 ; free virtual = 18832
-Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9565 ; free virtual = 18832
-Write Physdb Complete: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9565 ; free virtual = 18832
-INFO: [Common 17-1381] The checkpoint '/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_placed.dcp' has been generated.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41592 ; free virtual = 47346
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41588 ; free virtual = 47343
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41582 ; free virtual = 47336
+Write Physdb Complete: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41588 ; free virtual = 47342
+INFO: [Common 17-1381] The checkpoint '/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_placed.dcp' has been generated.
 Command: phys_opt_design
 Attempting to get a license for feature 'Implementation' and/or device 'xczu9eg'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xczu9eg'
 
 Starting Initial Update Timing Task
 
-Time (s): cpu = 00:00:11 ; elapsed = 00:00:03 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9565 ; free virtual = 18831
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:02 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41605 ; free virtual = 47275
 INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 1.886 | TNS= 0.000 | 
 INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. All physical synthesis setup optimizations will be skipped.
 INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
@@ -720,17 +720,17 @@ INFO: [Common 17-83] Releasing license: Implementation
 103 Infos, 107 Warnings, 4 Critical Warnings and 0 Errors encountered.
 phys_opt_design completed successfully
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.06 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9564 ; free virtual = 18831
-Wrote PlaceDB: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9579 ; free virtual = 18846
-Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9579 ; free virtual = 18846
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.05 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41606 ; free virtual = 47275
+Wrote PlaceDB: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41609 ; free virtual = 47279
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41609 ; free virtual = 47279
 Writing XDEF routing.
 Writing XDEF routing logical nets.
 Writing XDEF routing special nets.
-Wrote RouteStorage: Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.08 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9579 ; free virtual = 18846
-Wrote Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9579 ; free virtual = 18846
-Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9580 ; free virtual = 18847
-Write Physdb Complete: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9580 ; free virtual = 18847
-INFO: [Common 17-1381] The checkpoint '/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_physopt.dcp' has been generated.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.06 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41604 ; free virtual = 47274
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41600 ; free virtual = 47270
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41592 ; free virtual = 47262
+Write Physdb Complete: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41592 ; free virtual = 47262
+INFO: [Common 17-1381] The checkpoint '/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_physopt.dcp' has been generated.
 Command: route_design
 Attempting to get a license for feature 'Implementation' and/or device 'xczu9eg'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xczu9eg'
@@ -741,34 +741,34 @@ INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 
 
 Phase 1 Build RT Design
 Checksum: PlaceDB: 885263ab ConstDB: 0 ShapeSum: 7b5cbb49 RouteDB: 6cba783c
-Nodegraph reading from file.  Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.47 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9569 ; free virtual = 18836
+Nodegraph reading from file.  Time (s): cpu = 00:00:00.43 ; elapsed = 00:00:00.46 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41623 ; free virtual = 47294
 Post Restoration Checksum: NetGraph: 387caf2f | NumContArr: d179088d | Constraints: fa1fd3ef | Timing: c2a8fa9d
 Phase 1 Build RT Design | Checksum: 2c6be8648
 
-Time (s): cpu = 00:00:16 ; elapsed = 00:00:06 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9581 ; free virtual = 18850
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:05 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41643 ; free virtual = 47314
 
 Phase 2 Router Initialization
 
 Phase 2.1 Fix Topology Constraints
 Phase 2.1 Fix Topology Constraints | Checksum: 2c6be8648
 
-Time (s): cpu = 00:00:16 ; elapsed = 00:00:06 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9581 ; free virtual = 18850
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:05 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41650 ; free virtual = 47321
 
 Phase 2.2 Pre Route Cleanup
 Phase 2.2 Pre Route Cleanup | Checksum: 2c6be8648
 
-Time (s): cpu = 00:00:17 ; elapsed = 00:00:06 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9581 ; free virtual = 18850
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:05 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41648 ; free virtual = 47319
 
 Phase 2.3 Global Clock Net Routing
  Number of Nodes with overlaps = 0
 Phase 2.3 Global Clock Net Routing | Checksum: 2cc37f365
 
-Time (s): cpu = 00:00:20 ; elapsed = 00:00:07 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9577 ; free virtual = 18849
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:07 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41689 ; free virtual = 47362
 
 Phase 2.4 Update Timing
 Phase 2.4 Update Timing | Checksum: 2d416fe5c
 
-Time (s): cpu = 00:00:27 ; elapsed = 00:00:10 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9574 ; free virtual = 18845
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:09 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41672 ; free virtual = 47345
 INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.846  | TNS=0.000  | WHS=-0.270 | THS=-14.930|
 
 
@@ -777,12 +777,12 @@ Phase 2.5 Update Timing for Bus Skew
 Phase 2.5.1 Update Timing
 Phase 2.5.1 Update Timing | Checksum: 2a8ae7e31
 
-Time (s): cpu = 00:00:44 ; elapsed = 00:00:13 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9578 ; free virtual = 18850
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:13 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41672 ; free virtual = 47345
 INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.846  | TNS=0.000  | WHS=-0.537 | THS=-26.926|
 
 Phase 2.5 Update Timing for Bus Skew | Checksum: 20fc7a63e
 
-Time (s): cpu = 00:00:45 ; elapsed = 00:00:13 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9578 ; free virtual = 18850
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:13 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41672 ; free virtual = 47346
 
 Router Utilization Summary
   Global Vertical Routing Utilization    = 0.00153253 %
@@ -798,22 +798,22 @@ Router Utilization Summary
 
 Phase 2 Router Initialization | Checksum: 22fca13e5
 
-Time (s): cpu = 00:00:47 ; elapsed = 00:00:14 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9565 ; free virtual = 18837
+Time (s): cpu = 00:00:44 ; elapsed = 00:00:13 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41676 ; free virtual = 47350
 
 Phase 3 Global Routing
 Phase 3 Global Routing | Checksum: 22fca13e5
 
-Time (s): cpu = 00:00:47 ; elapsed = 00:00:14 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9565 ; free virtual = 18838
+Time (s): cpu = 00:00:44 ; elapsed = 00:00:13 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41678 ; free virtual = 47352
 
 Phase 4 Initial Routing
 
 Phase 4.1 Initial Net Routing Pass
 Phase 4.1 Initial Net Routing Pass | Checksum: 1d3693723
 
-Time (s): cpu = 00:00:58 ; elapsed = 00:00:18 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9592 ; free virtual = 18865
+Time (s): cpu = 00:00:54 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41643 ; free virtual = 47318
 Phase 4 Initial Routing | Checksum: 19f1b87f0
 
-Time (s): cpu = 00:00:58 ; elapsed = 00:00:18 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9596 ; free virtual = 18870
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:17 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41635 ; free virtual = 47310
 
 Phase 5 Rip-up And Reroute
 
@@ -827,15 +827,15 @@ INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.585  | TNS=0.000  | WHS
 
 Phase 5.1 Global Iteration 0 | Checksum: 201640a76
 
-Time (s): cpu = 00:01:43 ; elapsed = 00:00:33 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9600 ; free virtual = 18873
+Time (s): cpu = 00:01:36 ; elapsed = 00:00:31 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41618 ; free virtual = 47294
 
 Phase 5.2 Additional Iteration for Hold
 Phase 5.2 Additional Iteration for Hold | Checksum: 1d222563e
 
-Time (s): cpu = 00:01:43 ; elapsed = 00:00:33 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9600 ; free virtual = 18873
+Time (s): cpu = 00:01:37 ; elapsed = 00:00:31 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41618 ; free virtual = 47294
 Phase 5 Rip-up And Reroute | Checksum: 1d222563e
 
-Time (s): cpu = 00:01:43 ; elapsed = 00:00:33 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9600 ; free virtual = 18873
+Time (s): cpu = 00:01:37 ; elapsed = 00:00:31 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41618 ; free virtual = 47293
 
 Phase 6 Delay and Skew Optimization
 
@@ -846,15 +846,15 @@ INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.585  | TNS=0.000  | WHS
 
 Phase 6.1 Delay CleanUp | Checksum: 1cd9eedfc
 
-Time (s): cpu = 00:01:51 ; elapsed = 00:00:35 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9610 ; free virtual = 18883
+Time (s): cpu = 00:01:44 ; elapsed = 00:00:32 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41618 ; free virtual = 47294
 
 Phase 6.2 Clock Skew Optimization
 Phase 6.2 Clock Skew Optimization | Checksum: 1cd9eedfc
 
-Time (s): cpu = 00:01:51 ; elapsed = 00:00:35 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9610 ; free virtual = 18883
+Time (s): cpu = 00:01:44 ; elapsed = 00:00:32 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41611 ; free virtual = 47286
 Phase 6 Delay and Skew Optimization | Checksum: 1cd9eedfc
 
-Time (s): cpu = 00:01:51 ; elapsed = 00:00:35 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9610 ; free virtual = 18883
+Time (s): cpu = 00:01:44 ; elapsed = 00:00:32 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41611 ; free virtual = 47286
 
 Phase 7 Post Hold Fix
 
@@ -863,10 +863,10 @@ INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.585  | TNS=0.000  | WHS
 
 Phase 7.1 Hold Fix Iter | Checksum: 2583280f2
 
-Time (s): cpu = 00:01:57 ; elapsed = 00:00:36 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9604 ; free virtual = 18878
+Time (s): cpu = 00:01:50 ; elapsed = 00:00:34 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41613 ; free virtual = 47288
 Phase 7 Post Hold Fix | Checksum: 2583280f2
 
-Time (s): cpu = 00:01:57 ; elapsed = 00:00:36 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9604 ; free virtual = 18878
+Time (s): cpu = 00:01:50 ; elapsed = 00:00:34 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41604 ; free virtual = 47279
 
 Phase 8 Route finalize
 
@@ -884,29 +884,29 @@ Router Utilization Summary
 
 Phase 8 Route finalize | Checksum: 2583280f2
 
-Time (s): cpu = 00:01:58 ; elapsed = 00:00:36 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9604 ; free virtual = 18878
+Time (s): cpu = 00:01:51 ; elapsed = 00:00:34 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41602 ; free virtual = 47278
 
 Phase 9 Verifying routed nets
 
  Verification completed successfully
 Phase 9 Verifying routed nets | Checksum: 2583280f2
 
-Time (s): cpu = 00:01:58 ; elapsed = 00:00:36 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9603 ; free virtual = 18876
+Time (s): cpu = 00:01:51 ; elapsed = 00:00:34 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41600 ; free virtual = 47275
 
 Phase 10 Depositing Routes
 Phase 10 Depositing Routes | Checksum: 2583280f2
 
-Time (s): cpu = 00:02:01 ; elapsed = 00:00:38 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9602 ; free virtual = 18875
+Time (s): cpu = 00:01:53 ; elapsed = 00:00:35 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41606 ; free virtual = 47281
 
 Phase 11 Resolve XTalk
 Phase 11 Resolve XTalk | Checksum: 2583280f2
 
-Time (s): cpu = 00:02:01 ; elapsed = 00:00:38 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9602 ; free virtual = 18875
+Time (s): cpu = 00:01:54 ; elapsed = 00:00:35 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41616 ; free virtual = 47291
 
 Phase 12 Post Process Routing
 Phase 12 Post Process Routing | Checksum: 2583280f2
 
-Time (s): cpu = 00:02:01 ; elapsed = 00:00:38 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9601 ; free virtual = 18875
+Time (s): cpu = 00:01:54 ; elapsed = 00:00:35 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41616 ; free virtual = 47291
 
 Phase 13 Post Router Timing
 INFO: [Route 35-57] Estimated Timing Summary | WNS=1.585  | TNS=0.000  | WHS=0.010  | THS=0.000  |
@@ -914,36 +914,35 @@ INFO: [Route 35-57] Estimated Timing Summary | WNS=1.585  | TNS=0.000  | WHS=0.0
 INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
 Phase 13 Post Router Timing | Checksum: 2583280f2
 
-Time (s): cpu = 00:02:01 ; elapsed = 00:00:38 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9601 ; free virtual = 18875
-Total Elapsed time in route_design: 37.91 secs
+Time (s): cpu = 00:01:54 ; elapsed = 00:00:35 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41616 ; free virtual = 47291
+Total Elapsed time in route_design: 35.44 secs
 
 Phase 14 Post-Route Event Processing
 Phase 14 Post-Route Event Processing | Checksum: 1295d1f37
 
-Time (s): cpu = 00:02:02 ; elapsed = 00:00:38 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9601 ; free virtual = 18875
+Time (s): cpu = 00:01:54 ; elapsed = 00:00:36 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41607 ; free virtual = 47283
 INFO: [Route 35-16] Router Completed Successfully
 Ending Routing Task | Checksum: 1295d1f37
 
-Time (s): cpu = 00:02:02 ; elapsed = 00:00:38 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9590 ; free virtual = 18864
+Time (s): cpu = 00:01:55 ; elapsed = 00:00:36 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41604 ; free virtual = 47279
 
 Routing Is Done.
 INFO: [Common 17-83] Releasing license: Implementation
 117 Infos, 107 Warnings, 4 Critical Warnings and 0 Errors encountered.
 route_design completed successfully
-route_design: Time (s): cpu = 00:02:02 ; elapsed = 00:00:38 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9591 ; free virtual = 18864
+route_design: Time (s): cpu = 00:01:55 ; elapsed = 00:00:36 . Memory (MB): peak = 5100.242 ; gain = 0.000 ; free physical = 41618 ; free virtual = 47293
 INFO: [Vivado 12-24828] Executing command : report_drc -file pl_eth_10g_wrapper_drc_routed.rpt -pb pl_eth_10g_wrapper_drc_routed.pb -rpx pl_eth_10g_wrapper_drc_routed.rpx
 Command: report_drc -file pl_eth_10g_wrapper_drc_routed.rpt -pb pl_eth_10g_wrapper_drc_routed.pb -rpx pl_eth_10g_wrapper_drc_routed.rpx
 INFO: [IP_Flow 19-1839] IP Catalog is up to date.
 INFO: [DRC 23-27] Running DRC with 8 threads
-INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_drc_routed.rpt.
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_drc_routed.rpt.
 report_drc completed successfully
 INFO: [Vivado 12-24828] Executing command : report_methodology -file pl_eth_10g_wrapper_methodology_drc_routed.rpt -pb pl_eth_10g_wrapper_methodology_drc_routed.pb -rpx pl_eth_10g_wrapper_methodology_drc_routed.rpx
 Command: report_methodology -file pl_eth_10g_wrapper_methodology_drc_routed.rpt -pb pl_eth_10g_wrapper_methodology_drc_routed.pb -rpx pl_eth_10g_wrapper_methodology_drc_routed.rpx
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 INFO: [DRC 23-133] Running Methodology with 8 threads
-INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_methodology_drc_routed.rpt.
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_methodology_drc_routed.rpt.
 report_methodology completed successfully
-report_methodology: Time (s): cpu = 00:00:31 ; elapsed = 00:00:05 . Memory (MB): peak = 5249.711 ; gain = 0.000 ; free physical = 9424 ; free virtual = 18757
 INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -report_unconstrained -file pl_eth_10g_wrapper_timing_summary_routed.rpt -pb pl_eth_10g_wrapper_timing_summary_routed.pb -rpx pl_eth_10g_wrapper_timing_summary_routed.rpx -warn_on_violation 
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Temperature grade: E, Delay Type: min_max.
@@ -966,22 +965,52 @@ WARNING: [Power 33-332] Found switching activity that implies high-fanout reset 
 Resolution: To review and fix problems, please run Power Constraints Advisor in the GUI from Tools > Power Constraints Advisor or run report_power with the -advisory option to generate a text report.
 137 Infos, 109 Warnings, 4 Critical Warnings and 0 Errors encountered.
 report_power completed successfully
-report_power: Time (s): cpu = 00:00:16 ; elapsed = 00:00:08 . Memory (MB): peak = 5305.738 ; gain = 56.027 ; free physical = 9465 ; free virtual = 18760
+report_power: Time (s): cpu = 00:00:14 ; elapsed = 00:00:08 . Memory (MB): peak = 5151.289 ; gain = 51.047 ; free physical = 41608 ; free virtual = 47285
 INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file pl_eth_10g_wrapper_clock_utilization_routed.rpt
-generate_parallel_reports: Time (s): cpu = 00:01:11 ; elapsed = 00:00:22 . Memory (MB): peak = 5305.738 ; gain = 56.027 ; free physical = 9446 ; free virtual = 18742
+generate_parallel_reports: Time (s): cpu = 00:01:02 ; elapsed = 00:00:20 . Memory (MB): peak = 5151.289 ; gain = 51.047 ; free physical = 41556 ; free virtual = 47234
 INFO: [Timing 38-480] Writing timing data to binary archive.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.31 ; elapsed = 00:00:00.07 . Memory (MB): peak = 5305.738 ; gain = 0.000 ; free physical = 9446 ; free virtual = 18741
-Wrote PlaceDB: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5305.738 ; gain = 0.000 ; free physical = 9452 ; free virtual = 18748
-Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5305.738 ; gain = 0.000 ; free physical = 9452 ; free virtual = 18748
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.24 ; elapsed = 00:00:00.06 . Memory (MB): peak = 5151.289 ; gain = 0.000 ; free physical = 41567 ; free virtual = 47245
+Wrote PlaceDB: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5151.289 ; gain = 0.000 ; free physical = 41557 ; free virtual = 47235
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 5151.289 ; gain = 0.000 ; free physical = 41557 ; free virtual = 47235
 Writing XDEF routing.
 Writing XDEF routing logical nets.
 Writing XDEF routing special nets.
-Wrote RouteStorage: Time (s): cpu = 00:00:00.53 ; elapsed = 00:00:00.27 . Memory (MB): peak = 5305.738 ; gain = 0.000 ; free physical = 9460 ; free virtual = 18755
-Wrote Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 5305.738 ; gain = 0.000 ; free physical = 9460 ; free virtual = 18755
-Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5305.738 ; gain = 0.000 ; free physical = 9460 ; free virtual = 18755
-Write Physdb Complete: Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 5305.738 ; gain = 0.000 ; free physical = 9460 ; free virtual = 18755
-INFO: [Common 17-1381] The checkpoint '/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_routed.dcp' has been generated.
-INFO: [Common 17-206] Exiting Vivado at Wed Jun  4 09:34:32 2025...
+Wrote RouteStorage: Time (s): cpu = 00:00:00.43 ; elapsed = 00:00:00.24 . Memory (MB): peak = 5151.289 ; gain = 0.000 ; free physical = 41537 ; free virtual = 47215
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 5151.289 ; gain = 0.000 ; free physical = 41543 ; free virtual = 47221
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 5151.289 ; gain = 0.000 ; free physical = 41538 ; free virtual = 47216
+Write Physdb Complete: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 5151.289 ; gain = 0.000 ; free physical = 41538 ; free virtual = 47216
+INFO: [Common 17-1381] The checkpoint '/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/impl_1/pl_eth_10g_wrapper_routed.dcp' has been generated.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/tx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/tx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/rx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/rx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/I_CMD_STATUS/I_CMD_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/I_CMD_STATUS/GEN_INCLUDE_STATUS_FIFO.I_STS_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-167] Found XPM memory block pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to auto. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst block.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/I_CMD_STATUS/I_CMD_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/I_CMD_STATUS/GEN_INCLUDE_STATUS_FIFO.I_STS_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+Command: write_bitstream -force pl_eth_10g_wrapper.bit
+Attempting to get a license for feature 'Implementation' and/or device 'xczu9eg'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xczu9eg'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado 12-3199] DRC finished with 0 Errors
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+INFO: [Designutils 20-2272] Running write_bitstream with 8 threads.
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./pl_eth_10g_wrapper.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Implementation
+157 Infos, 109 Warnings, 4 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:29 ; elapsed = 00:00:14 . Memory (MB): peak = 5383.402 ; gain = 0.000 ; free physical = 41359 ; free virtual = 47051
+INFO: [Common 17-206] Exiting Vivado at Wed Aug  6 11:55:55 2025...
 
 *** Running vivado
     with args -log pl_eth_10g_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source pl_eth_10g_wrapper.tcl -notrace
@@ -991,36 +1020,36 @@ INFO: [Common 17-206] Exiting Vivado at Wed Jun  4 09:34:32 2025...
   **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
   **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
   **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-  **** Start of session at: Wed Jun  4 09:34:39 2025
+  **** Start of session at: Thu Aug  7 09:48:39 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source pl_eth_10g_wrapper.tcl -notrace
 Command: open_checkpoint pl_eth_10g_wrapper_routed.dcp
 INFO: [Device 21-403] Loading part xczu9eg-ffvb1156-2-e
-Netlist sorting complete. Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.25 . Memory (MB): peak = 2466.203 ; gain = 0.000 ; free physical = 11990 ; free virtual = 21284
+Netlist sorting complete. Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.24 . Memory (MB): peak = 2307.566 ; gain = 0.000 ; free physical = 12235 ; free virtual = 15433
 INFO: [Netlist 29-17] Analyzing 892 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-479] Netlist was created with Vivado 2024.2
 INFO: [Project 1-570] Preparing netlist for logic optimization
-Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2474.207 ; gain = 0.000 ; free physical = 11985 ; free virtual = 21278
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2315.570 ; gain = 0.000 ; free physical = 12241 ; free virtual = 15443
 INFO: [Timing 38-478] Restoring timing data from binary archive.
 INFO: [Timing 38-479] Binary timing data restore complete.
 INFO: [Project 1-856] Restoring constraints from binary archive.
 INFO: [Project 1-853] Binary constraint restore complete.
 INFO: [Designutils 20-5722] Start Reading Physical Databases.
 Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2863.477 ; gain = 0.000 ; free physical = 11670 ; free virtual = 20964
+Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2712.809 ; gain = 0.000 ; free physical = 12013 ; free virtual = 15289
 Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2866.477 ; gain = 3.000 ; free physical = 11663 ; free virtual = 20956
-Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2901.930 ; gain = 33.070 ; free physical = 11626 ; free virtual = 20919
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2901.930 ; gain = 0.000 ; free physical = 11626 ; free virtual = 20919
+Read Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2714.809 ; gain = 2.000 ; free physical = 11998 ; free virtual = 15273
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2750.262 ; gain = 33.070 ; free physical = 11966 ; free virtual = 15238
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2750.262 ; gain = 0.000 ; free physical = 11966 ; free virtual = 15238
 Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3368.102 ; gain = 466.172 ; free physical = 11252 ; free virtual = 20544
-Read Physdb Files: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 3368.102 ; gain = 504.625 ; free physical = 11252 ; free virtual = 20544
-Restored from archive | CPU: 7.390000 secs | Memory: 461.145699 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 3368.102 ; gain = 504.625 ; free physical = 11252 ; free virtual = 20542
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3368.102 ; gain = 0.000 ; free physical = 11251 ; free virtual = 20542
+Read RouteStorage: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 3218.402 ; gain = 468.141 ; free physical = 11547 ; free virtual = 14780
+Read Physdb Files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3218.402 ; gain = 505.594 ; free physical = 11547 ; free virtual = 14780
+Restored from archive | CPU: 6.390000 secs | Memory: 461.144905 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3218.402 ; gain = 508.562 ; free physical = 11547 ; free virtual = 14780
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3218.402 ; gain = 0.000 ; free physical = 11547 ; free virtual = 14782
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 63 instances were transformed.
   RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 18 instances
@@ -1029,7 +1058,7 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   SRLC32E => SRL16E: 4 instances
 
 INFO: [Project 1-604] Checkpoint was created with Vivado v2024.2 (64-bit) build 5239630
-open_checkpoint: Time (s): cpu = 00:00:23 ; elapsed = 00:00:23 . Memory (MB): peak = 3368.102 ; gain = 1902.227 ; free physical = 11251 ; free virtual = 20542
+open_checkpoint: Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 3218.402 ; gain = 1735.625 ; free physical = 11531 ; free virtual = 14782
 INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/tx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/tx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
 INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/rx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/rx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
 INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/I_CMD_STATUS/I_CMD_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
@@ -1045,7 +1074,7 @@ INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc
 Running DRC as a precondition to command write_bitstream
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/elya/Xilinx/Vivado/2024.2/data/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/eric/Xilinx/Vivado/2024.2/data/ip'.
 INFO: [DRC 23-27] Running DRC with 8 threads
 INFO: [Vivado 12-3199] DRC finished with 0 Errors
 INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
@@ -1061,5 +1090,167 @@ INFO: [Vivado 12-1842] Bitgen Completed Successfully.
 INFO: [Common 17-83] Releasing license: Implementation
 31 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
 write_bitstream completed successfully
-write_bitstream: Time (s): cpu = 00:00:34 ; elapsed = 00:00:16 . Memory (MB): peak = 3993.926 ; gain = 625.824 ; free physical = 10646 ; free virtual = 19941
-INFO: [Common 17-206] Exiting Vivado at Wed Jun  4 09:35:20 2025...
+write_bitstream: Time (s): cpu = 00:00:30 ; elapsed = 00:00:14 . Memory (MB): peak = 3838.266 ; gain = 619.863 ; free physical = 10975 ; free virtual = 14224
+INFO: [Common 17-206] Exiting Vivado at Thu Aug  7 09:49:15 2025...
+
+*** Running vivado
+    with args -log pl_eth_10g_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source pl_eth_10g_wrapper.tcl -notrace
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Thu Aug  7 09:52:00 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source pl_eth_10g_wrapper.tcl -notrace
+Command: open_checkpoint pl_eth_10g_wrapper_routed.dcp
+INFO: [Device 21-403] Loading part xczu9eg-ffvb1156-2-e
+Netlist sorting complete. Time (s): cpu = 00:00:00.24 ; elapsed = 00:00:00.24 . Memory (MB): peak = 2307.668 ; gain = 0.000 ; free physical = 12126 ; free virtual = 15477
+INFO: [Netlist 29-17] Analyzing 892 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2315.672 ; gain = 0.000 ; free physical = 12162 ; free virtual = 15462
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2712.910 ; gain = 0.000 ; free physical = 11903 ; free virtual = 15203
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2714.910 ; gain = 2.000 ; free physical = 11888 ; free virtual = 15188
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2750.363 ; gain = 33.070 ; free physical = 11890 ; free virtual = 15195
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2750.363 ; gain = 0.000 ; free physical = 11890 ; free virtual = 15195
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 3217.270 ; gain = 466.906 ; free physical = 11440 ; free virtual = 14741
+Read Physdb Files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3217.270 ; gain = 504.359 ; free physical = 11440 ; free virtual = 14741
+Restored from archive | CPU: 6.370000 secs | Memory: 461.144905 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3217.270 ; gain = 507.328 ; free physical = 11440 ; free virtual = 14741
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3217.270 ; gain = 0.000 ; free physical = 11440 ; free virtual = 14741
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 63 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 18 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 35 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 6 instances
+  SRLC32E => SRL16E: 4 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2024.2 (64-bit) build 5239630
+open_checkpoint: Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 3217.270 ; gain = 1762.781 ; free physical = 11440 ; free virtual = 14741
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/tx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/tx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/rx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/rx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/I_CMD_STATUS/I_CMD_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/I_CMD_STATUS/GEN_INCLUDE_STATUS_FIFO.I_STS_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-167] Found XPM memory block pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to auto. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst block.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/I_CMD_STATUS/I_CMD_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/I_CMD_STATUS/GEN_INCLUDE_STATUS_FIFO.I_STS_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+Command: write_bitstream -force pl_eth_10g_wrapper.bit
+Attempting to get a license for feature 'Implementation' and/or device 'xczu9eg'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xczu9eg'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/eric/Xilinx/Vivado/2024.2/data/ip'.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado 12-3199] DRC finished with 0 Errors
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+INFO: [Designutils 20-2272] Running write_bitstream with 8 threads.
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./pl_eth_10g_wrapper.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Implementation
+31 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:29 ; elapsed = 00:00:14 . Memory (MB): peak = 3836.258 ; gain = 618.988 ; free physical = 10833 ; free virtual = 14147
+INFO: [Common 17-206] Exiting Vivado at Thu Aug  7 09:52:34 2025...
+
+*** Running vivado
+    with args -log pl_eth_10g_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source pl_eth_10g_wrapper.tcl -notrace
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Thu Aug  7 09:55:35 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source pl_eth_10g_wrapper.tcl -notrace
+Command: open_checkpoint pl_eth_10g_wrapper_routed.dcp
+INFO: [Device 21-403] Loading part xczu9eg-ffvb1156-2-e
+Netlist sorting complete. Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.25 . Memory (MB): peak = 2307.652 ; gain = 0.000 ; free physical = 12031 ; free virtual = 15385
+INFO: [Netlist 29-17] Analyzing 892 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2315.656 ; gain = 0.000 ; free physical = 12043 ; free virtual = 15379
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2712.895 ; gain = 0.000 ; free physical = 11425 ; free virtual = 14735
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2714.895 ; gain = 2.000 ; free physical = 11409 ; free virtual = 14720
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2750.348 ; gain = 33.070 ; free physical = 11370 ; free virtual = 14673
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2750.348 ; gain = 0.000 ; free physical = 11370 ; free virtual = 14673
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 3217.254 ; gain = 466.906 ; free physical = 9988 ; free virtual = 13291
+Read Physdb Files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3217.254 ; gain = 504.359 ; free physical = 9988 ; free virtual = 13291
+Restored from archive | CPU: 6.720000 secs | Memory: 461.144905 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 3217.254 ; gain = 507.328 ; free physical = 9988 ; free virtual = 13291
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3217.254 ; gain = 0.000 ; free physical = 9988 ; free virtual = 13291
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 63 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 18 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 35 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 6 instances
+  SRLC32E => SRL16E: 4 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2024.2 (64-bit) build 5239630
+open_checkpoint: Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 3217.254 ; gain = 1737.391 ; free physical = 9988 ; free virtual = 13291
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/tx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/tx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/rx_data_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/rx_data_fifo>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/I_CMD_STATUS/I_CMD_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/I_CMD_STATUS/GEN_INCLUDE_STATUS_FIFO.I_STS_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-167] Found XPM memory block pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to auto. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_XD_FIFO/NON_BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst block.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/I_CMD_STATUS/I_CMD_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/I_CMD_STATUS/GEN_INCLUDE_STATUS_FIFO.I_STS_FIFO/USE_ASYNC_FIFO.I_ASYNC_FIFO/I_ASYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_async_inst/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+INFO: [Memdata 28-208] The XPM instance: <pl_eth_10g_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst> is part of IP: <pl_eth_10g_i/axi_dma_0>. This XPM instance will be excluded from the .mmi because updatemem is prohibited from making changes to an XPM that is part of an IP.
+Command: write_bitstream -force pl_eth_10g_wrapper.bit
+Attempting to get a license for feature 'Implementation' and/or device 'xczu9eg'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xczu9eg'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/eric/Xilinx/Vivado/2024.2/data/ip'.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado 12-3199] DRC finished with 0 Errors
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+INFO: [Designutils 20-2272] Running write_bitstream with 8 threads.
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./pl_eth_10g_wrapper.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Implementation
+31 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:31 ; elapsed = 00:00:14 . Memory (MB): peak = 3835.062 ; gain = 617.809 ; free physical = 8967 ; free virtual = 12273
+INFO: [Common 17-206] Exiting Vivado at Thu Aug  7 09:56:10 2025...

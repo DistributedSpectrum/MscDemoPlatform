@@ -9,7 +9,7 @@ config SYSTEM_ZYNQMP
         bool "ZYNQMP Configuration"
         help
           ZYNQMP Configuration for petalinux project.
-          All these config options will be in /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/config
+          All these config options will be in /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/config
 
 config SUBSYSTEM_VARIANT_ZYNQMPEG
         bool
@@ -21,4 +21,4 @@ config SUBSYSTEM_DISTRO_PETALINUX
         default y
         help
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.main
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.main

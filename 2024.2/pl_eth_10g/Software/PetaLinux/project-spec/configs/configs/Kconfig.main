@@ -33,22 +33,22 @@ config SUBSYSTEM_ENDIAN_LITTLE
 
 if SUBSYSTEM_DISTRO_PETALINUX
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.linuxcompselection
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.linuxcompselection
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.autoconfigsettings
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.autoconfigsettings
 
 endif
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.syshw
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.syshw
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.dtgsettings
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.dtgsettings
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.bootcompconfigurations
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.bootcompconfigurations
 
 if SUBSYSTEM_DISTRO_PETALINUX
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.imagepkgconfigurations
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.imagepkgconfigurations
 
 endif
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.yoctobuildsettings
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/configs/Kconfig.yoctobuildsettings

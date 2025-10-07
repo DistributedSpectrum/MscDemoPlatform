@@ -8,9 +8,9 @@
 # 
 
 if [ -z "$PATH" ]; then
-  PATH=/home/elya/Xilinx/Vitis/2024.2/bin:/home/elya/Xilinx/Vivado/2024.2/ids_lite/ISE/bin/lin64:/home/elya/Xilinx/Vivado/2024.2/bin
+  PATH=/home/eric/Xilinx/Vitis/2024.2/bin:/home/eric/Xilinx/Vivado/2024.2/ids_lite/ISE/bin/lin64:/home/eric/Xilinx/Vivado/2024.2/bin
 else
-  PATH=/home/elya/Xilinx/Vitis/2024.2/bin:/home/elya/Xilinx/Vivado/2024.2/ids_lite/ISE/bin/lin64:/home/elya/Xilinx/Vivado/2024.2/bin:$PATH
+  PATH=/home/eric/Xilinx/Vitis/2024.2/bin:/home/eric/Xilinx/Vivado/2024.2/ids_lite/ISE/bin/lin64:/home/eric/Xilinx/Vivado/2024.2/bin:$PATH
 fi
 export PATH
 
@@ -21,7 +21,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/synth_1'
+HD_PWD='/home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Hardware/pl_eth_10g_hw/pl_eth_10g.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

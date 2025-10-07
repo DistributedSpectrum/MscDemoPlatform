@@ -1,7 +1,7 @@
-APP = msc-app
+APP = msc-server
 
 # Add any other object files to this list below
-APP_OBJS = msc-app.o
+APP_OBJS = msc-server.o
 
 all: build
 

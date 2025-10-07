@@ -9306,7 +9306,7 @@ config Init-manager-sysvinit
 endchoice
 endmenu
 
-source /home/elya/Public/ZCU102-Ethernet-main/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/rootfsconfigs/Kconfig.user
+source /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/project-spec/configs/rootfsconfigs/Kconfig.user
 
 menu "PetaLinux RootFS Settings"
 config ADD_EXTRA_USERS

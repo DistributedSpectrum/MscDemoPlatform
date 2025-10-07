@@ -6,3 +6,8 @@ CONFIG_peekpoke
 CONFIG_ethtool
 CONFIG_phytool
 CONFIG_iperf3
+CONFIG_msc-app
+CONFIG_msc-server
+CONFIG_msc-peekpoke
+CONFIG_msc-system
+CONFIG_nginx

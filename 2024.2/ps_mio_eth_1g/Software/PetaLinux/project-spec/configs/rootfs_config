@@ -363,14 +363,14 @@ CONFIG_mtd-utils=y
 #
 # usbutils 
 #
-# CONFIG_usbutils is not set
+CONFIG_usbutils=y
 # CONFIG_usbutils-dev is not set
 # CONFIG_usbutils-dbg is not set
 
 #
 # util-linux 
 #
-# CONFIG_util-linux is not set
+CONFIG_util-linux=y
 # CONFIG_util-linux-sulogin is not set
 # CONFIG_util-linux-losetup is not set
 # CONFIG_util-linux-hwclock is not set
@@ -382,7 +382,7 @@ CONFIG_mtd-utils=y
 # CONFIG_util-linux-umount is not set
 # CONFIG_util-linux-findfs is not set
 # CONFIG_util-linux-agetty is not set
-# CONFIG_util-linux-mount is not set
+CONFIG_util-linux-mount=y
 # CONFIG_util-linux-sfdisk is not set
 # CONFIG_util-linux-swaponoff is not set
 # CONFIG_util-linux-fsck.cramfs is not set
@@ -3928,7 +3928,7 @@ CONFIG_u-boot-tools=y
 #
 # packagegroup-networking-stack 
 #
-# CONFIG_packagegroup-networking-stack is not set
+CONFIG_packagegroup-networking-stack=y
 # CONFIG_packagegroup-networking-stack-dbg is not set
 # CONFIG_packagegroup-networking-stack-dev is not set
 
@@ -4002,6 +4002,8 @@ CONFIG_Init-manager-systemd=y
 # CONFIG_gpio-demo is not set
 CONFIG_iperf3=y
 CONFIG_msc-app=y
+CONFIG_msc-server=y
+CONFIG_nginx=y
 # CONFIG_peekpoke is not set
 CONFIG_phytool=y
 

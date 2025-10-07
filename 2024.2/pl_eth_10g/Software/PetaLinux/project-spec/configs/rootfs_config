@@ -1377,7 +1377,7 @@ CONFIG_libdfx=y
 #
 # libeigen 
 #
-# CONFIG_libeigen-dev is not set
+CONFIG_libeigen-dev=y
 # CONFIG_libeigen-dbg is not set
 
 #
@@ -3928,7 +3928,7 @@ CONFIG_u-boot-tools=y
 #
 # packagegroup-networking-stack 
 #
-# CONFIG_packagegroup-networking-stack is not set
+CONFIG_packagegroup-networking-stack=y
 # CONFIG_packagegroup-networking-stack-dbg is not set
 # CONFIG_packagegroup-networking-stack-dev is not set
 
@@ -4001,7 +4001,12 @@ CONFIG_Init-manager-systemd=y
 #
 # CONFIG_gpio-demo is not set
 CONFIG_iperf3=y
-# CONFIG_peekpoke is not set
+CONFIG_msc-app=y
+CONFIG_msc-peekpoke=y
+CONFIG_msc-server=y
+CONFIG_msc-system=y
+CONFIG_nginx=y
+CONFIG_peekpoke=y
 CONFIG_phytool=y
 
 #

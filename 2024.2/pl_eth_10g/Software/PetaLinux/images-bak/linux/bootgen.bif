@@ -1,0 +1,9 @@
+the_ROM_image:
+{
+	[bootloader, destination_cpu=a53-0] /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/images/linux/zynqmp_fsbl.elf
+	[pmufw_image] /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/images/linux/pmufw.elf
+	[destination_device=pl] /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/images/linux/pl_eth_10g_wrapper_2net.bit
+	[destination_cpu=a53-0, exception_level=el-3, trustzone] /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/images/linux/bl31.elf
+	[destination_cpu=a53-0, load=0x100000] /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/images/linux/system.dtb
+	[destination_cpu=a53-0, exception_level=el-2] /home/eric/Projects/MscDemoPlatform/2024.2/pl_eth_10g/Software/PetaLinux/images/linux/u-boot.elf
+}

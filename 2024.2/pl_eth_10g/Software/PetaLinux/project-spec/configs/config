@@ -261,8 +261,8 @@ CONFIG_SUBSYSTEM_TFTPBOOT_DIR="/tftpboot"
 #
 # Firmware Version Configuration
 #
-CONFIG_SUBSYSTEM_HOSTNAME="PetaLinux"
-CONFIG_SUBSYSTEM_PRODUCT="PetaLinux"
+CONFIG_SUBSYSTEM_HOSTNAME="eric-petalinux"
+CONFIG_SUBSYSTEM_PRODUCT="eric-petalinux"
 CONFIG_SUBSYSTEM_FW_VERSION="1.00"
 CONFIG_YOCTO_MACHINE_NAME="zynqmp-generic"
 CONFIG_YOCTO_INCLUDE_MACHINE_NAME=""
@@ -311,5 +311,6 @@ CONFIG_YOCTO_NETWORK_SSTATE_FEEDS_URL="https://petalinux.xilinx.com/sswreleases/
 #
 # User Layers
 #
-CONFIG_USER_LAYER_0=""
+CONFIG_USER_LAYER_0="${PROOT}/project-spec/meta-rust-bin"
+CONFIG_USER_LAYER_1=""
 CONFIG_SUBSYSTEM_BOOTARGS_GENERATED="earlycon console=ttyPS0,115200 root=/dev/mmcblk0p2 ro rootwait"

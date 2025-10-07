@@ -1,0 +1,7 @@
+[Match]
+OriginalName=eth1
+
+[Link]
+Name=end2
+MTUBytes=9000
+
